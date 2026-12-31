@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:19:23.252Z",
+  "updatedAt": "2026-12-31T12:49:59.817Z",
   "positions": [
     {
       "id": "tiger-sp500",
@@ -57,10 +57,10 @@
       "ticker": "SCHD",
       "market": "US",
       "currency": "USD",
-      "quantity": 1660,
-      "bookValue": 28.9958,
-      "purchaseAmount": 48133.028,
-      "avgFxRate": 1449.1631,
+      "quantity": 1694,
+      "bookValue": 29.114,
+      "purchaseAmount": 49319.116,
+      "avgFxRate": 1446.3666,
       "isDividendStock": true,
       "dividends": [
         {
